@@ -1,0 +1,142 @@
+{"timestamp":"2025-12-12T17:07:07.749595Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-12T17:07:07.750456Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/nasa_apod_to_supabase.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-12T17:07:07.772440Z","level":"info","event":"Pipeline upsert result: {{ task_instance.xcom_pull(task_ids='upsert_to_supabase', dag_id='nasa_apod_pipeline', key='return_value') }}","logger":"unusual_prefix_19d11bff8931c19be71c5e51988c9f24c207e735_nasa_apod_to_supabase","filename":"nasa_apod_to_supabase.py","lineno":110}
+{"timestamp":"2025-12-12T17:07:07.772745Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/nasa_apod_to_supabase.py","lineno":9,"logger":"py.warnings"}
+{"timestamp":"2025-12-12T17:07:07.772991Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/nasa_apod_to_supabase.py","lineno":10,"logger":"py.warnings"}
+{"timestamp":"2025-12-12T17:07:07.788338Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-12T17:07:07.788701Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-12T17:07:07.789007Z","level":"info","event":"Current task name:fetch_apod","logger":"task.stdout"}
+{"timestamp":"2025-12-12T17:07:07.789224Z","level":"info","event":"Dag name:nasa_apod_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-12-12T17:07:07.789905Z","level":"error","event":"--- Logging error ---","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.790462Z","level":"error","event":"Traceback (most recent call last):","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.790682Z","level":"error","event":"  File \"/usr/python/lib/python3.12/logging/__init__.py\", line 1160, in emit","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.790897Z","level":"error","event":"    msg = self.format(record)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.791093Z","level":"error","event":"          ^^^^^^^^^^^^^^^^^^^","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.791353Z","level":"error","event":"  File \"/usr/python/lib/python3.12/logging/__init__.py\", line 999, in format","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.791607Z","level":"error","event":"    return fmt.format(record)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.791925Z","level":"error","event":"           ^^^^^^^^^^^^^^^^^^","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.792184Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/structlog/stdlib.py\", line 1154, in format","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.792420Z","level":"error","event":"    ed = cast(EventDict, proc(logger, meth_name, ed))","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.792622Z","level":"error","event":"                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.792797Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/structlog/stdlib.py\", line 764, in __call__","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.792956Z","level":"error","event":"    if len(args) == 1 and isinstance(args[0], dict) and args[0]:","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.793123Z","level":"error","event":"                                     ~~~~^^^","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.793326Z","level":"error","event":"KeyError: 0","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.793587Z","level":"error","event":"Call stack:","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.796737Z","level":"error","event":"  File \"/home/airflow/.local/bin/airflow\", line 7, in <module>","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.797171Z","level":"error","event":"    sys.exit(main())","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.797511Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/__main__.py\", line 55, in main","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.797769Z","level":"error","event":"    args.func(args)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.798030Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py\", line 49, in command","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.798294Z","level":"error","event":"    return func(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.798515Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py\", line 114, in wrapper","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.798721Z","level":"error","event":"    return f(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.799512Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/celery/cli/celery_command.py\", line 66, in wrapper","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.799817Z","level":"error","event":"    providers_configuration_loaded(func)(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.800110Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/providers_configuration_loader.py\", line 54, in wrapped_function","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.800423Z","level":"error","event":"    return func(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.800751Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/celery/cli/celery_command.py\", line 294, in worker","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.801094Z","level":"error","event":"    _run_command_with_daemon_option(","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.801355Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/celery/cli/celery_command.py\", line 52, in _run_command_with_daemon_option","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.801705Z","level":"error","event":"    run_command_with_daemon_option(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.801956Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/daemon_utils.py\", line 86, in run_command_with_daemon_option","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.802193Z","level":"error","event":"    callback()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.802425Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/celery/cli/celery_command.py\", line 287, in run_celery_worker","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.802632Z","level":"error","event":"    celery_app.worker_main(options)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.802866Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/app/base.py\", line 487, in worker_main","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.803129Z","level":"error","event":"    self.start(argv=argv)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.803340Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/app/base.py\", line 467, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.803545Z","level":"error","event":"    celery.main(args=argv, standalone_mode=False)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.803789Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/click/core.py\", line 1406, in main","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.804012Z","level":"error","event":"    rv = self.invoke(ctx)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.804221Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/click/core.py\", line 1873, in invoke","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.804446Z","level":"error","event":"    return _process_result(sub_ctx.command.invoke(sub_ctx))","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.804620Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/click/core.py\", line 1269, in invoke","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.804817Z","level":"error","event":"    return ctx.invoke(self.callback, **ctx.params)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.805074Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/click/core.py\", line 824, in invoke","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.805318Z","level":"error","event":"    return callback(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.805562Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/click/decorators.py\", line 34, in new_func","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.805822Z","level":"error","event":"    return f(get_current_context(), *args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.806078Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/bin/base.py\", line 135, in caller","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.806280Z","level":"error","event":"    return f(ctx, *args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.806474Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/bin/worker.py\", line 367, in worker","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.806680Z","level":"error","event":"    worker.start()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.806872Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/worker/worker.py\", line 203, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.807060Z","level":"error","event":"    self.blueprint.start(self)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.807328Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/bootsteps.py\", line 116, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.807511Z","level":"error","event":"    step.start(parent)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.807668Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/bootsteps.py\", line 365, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.807860Z","level":"error","event":"    return self.obj.start()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.808080Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/concurrency/base.py\", line 130, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.808304Z","level":"error","event":"    self.on_start()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.808500Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/concurrency/prefork.py\", line 109, in on_start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.808703Z","level":"error","event":"    P = self._pool = Pool(processes=self.limit,","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.808992Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/concurrency/asynpool.py\", line 475, in __init__","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.809221Z","level":"error","event":"    super().__init__(processes, *args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.809523Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/pool.py\", line 1046, in __init__","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.809761Z","level":"error","event":"    self._create_worker_process(i)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.810167Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/concurrency/asynpool.py\", line 493, in _create_worker_process","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.810406Z","level":"error","event":"    return super()._create_worker_process(i)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.810617Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/pool.py\", line 1158, in _create_worker_process","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.810820Z","level":"error","event":"    w.start()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.811111Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/process.py\", line 120, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.811335Z","level":"error","event":"    self._popen = self._Popen(self)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.811567Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/context.py\", line 331, in _Popen","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.811844Z","level":"error","event":"    return Popen(process_obj)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.812062Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/popen_fork.py\", line 22, in __init__","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.812356Z","level":"error","event":"    self._launch(process_obj)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.812715Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/popen_fork.py\", line 77, in _launch","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.813039Z","level":"error","event":"    code = process_obj._bootstrap()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.813231Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/process.py\", line 323, in _bootstrap","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.813391Z","level":"error","event":"    self.run()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.813597Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/process.py\", line 110, in run","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.813825Z","level":"error","event":"    self._target(*self._args, **self._kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814029Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/pool.py\", line 292, in __call__","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814184Z","level":"error","event":"    sys.exit(self.workloop(pid=pid))","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814328Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/billiard/pool.py\", line 362, in workloop","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814494Z","level":"error","event":"    result = (True, prepare_result(fun(*args, **kwargs)))","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814641Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/app/trace.py\", line 694, in fast_trace_task","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814781Z","level":"error","event":"    R, I, T, Rstr = tasks[task].__trace__(","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.814961Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/app/trace.py\", line 479, in trace_task","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.815162Z","level":"error","event":"    R = retval = fun(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.815424Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/celery/app/trace.py\", line 779, in __protected_call__","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.815705Z","level":"error","event":"    return self.run(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.816015Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/celery/executors/celery_executor_utils.py\", line 164, in execute_workload","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.816350Z","level":"error","event":"    supervise(","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.816591Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 1984, in supervise","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.816786Z","level":"error","event":"    process = ActivitySubprocess.start(","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.817053Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 953, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.817278Z","level":"error","event":"    proc: Self = super().start(id=what.id, client=client, target=target, logger=logger, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.817476Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 489, in start","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.817674Z","level":"error","event":"    _fork_main(child_requests, child_stdout, child_stderr, child_logs.fileno(), target)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.817870Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 388, in _fork_main","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.818065Z","level":"error","event":"    target()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.818221Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py\", line 206, in _subprocess_main","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.818414Z","level":"error","event":"    main()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.818634Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 1475, in main","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.818859Z","level":"error","event":"    state, _, error = run(ti, context, log)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.819056Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 934, in run","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.819249Z","level":"error","event":"    result = _execute_task(context=context, ti=ti, log=log)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.819435Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py\", line 1325, in _execute_task","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.819667Z","level":"error","event":"    result = ctx.run(execute, context=context)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.819881Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py\", line 417, in wrapper","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.820089Z","level":"error","event":"    return func(self, *args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.820282Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/decorator.py\", line 252, in execute","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.820467Z","level":"error","event":"    return_value = super().execute(context)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.820678Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py\", line 417, in wrapper","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.820916Z","level":"error","event":"    return func(self, *args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.821143Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py\", line 215, in execute","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.821394Z","level":"error","event":"    return_value = self.execute_callable()","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.821609Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py\", line 238, in execute_callable","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.821851Z","level":"error","event":"    return runner.run(*self.op_args, **self.op_kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.822054Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py\", line 82, in run","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.822246Z","level":"error","event":"    return func(*args, **kwargs)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.822449Z","level":"error","event":"  File \"/opt/airflow/dags/nasa_apod_to_supabase.py\", line 45, in fetch_apod","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.822694Z","level":"error","event":"    log.info(\"Fetching APOD with params: %s\", params)","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.822873Z","level":"error","event":"Message: 'Fetching APOD with params: %s'","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:07.823076Z","level":"error","event":"Arguments: {'api_key': 'ai40hxUg7wyFi0B4MT7kidR1IPQPtze3mSpLotHl'}","logger":"task.stderr"}
+{"timestamp":"2025-12-12T17:07:09.354728Z","level":"info","event":"Done. Returned value was: {'copyright': 'Dennis Lehtonen', 'date': '2025-12-12', 'explanation': 'In a Finnish myth, when an arctic fox runs so fast that its bushy tail brushes the mountains, flaming sparks are cast into the heavens creating the northern lights. In fact the Finnish word \"revontulet\", a name for the aurora borealis or northern lights, can be translated as fire fox. So that evocative myth took on a special significance for the photographer of this northern night skyscape from Finnish Lapland near Kilpisjarvi Lake. The snowy scene is illuminated by moonlight. Saana, an iconic fell or mountain of Lapland, rises at the right in the background. But as the beautiful nothern lights danced overhead, the wild fire fox in the foreground enthusiastically ran around the photographer and his equipment, making it difficult to capture in this lucky single shot.', 'hdurl': 'https://apod.nasa.gov/apod/image/2512/Firefox-Lehtonen-Dennis.jpg', 'media_type': 'image', 'service_version': 'v1', 'title': 'Northern Fox Fires', 'url': 'https://apod.nasa.gov/apod/image/2512/Firefox-Lehtonen-Dennis1024.jpg'}","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":217}
+{"timestamp":"2025-12-12T17:07:09.355072Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019b1387-d0c1-7a8c-aee3-fdfbab37c305'), task_id='fetch_apod', dag_id='nasa_apod_pipeline', run_id='manual__2025-12-12T17:07:02+00:00', try_number=1, dag_version_id=UUID('019b1386-5a26-73d1-9826-f79e91aef066'), map_index=-1, hostname='5316dc82c55c', context_carrier={}, task=<Task(_PythonDecoratedOperator): fetch_apod>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2025, 12, 12, 17, 7, 7, 517291, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1370}
+{"timestamp":"2025-12-12T17:07:09.463633Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-12T17:07:09.464299Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-12T17:07:09.464966Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): fetch_apod>","logger":"task.stdout"}
